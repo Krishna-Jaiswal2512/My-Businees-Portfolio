@@ -17,16 +17,16 @@ export default function WhyUs() {
         {/* Labeled Section Header */}
         <div className="border-b border-cyber-border pb-10 mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="space-y-4">
-            <div className="font-mono text-xs text-neon-green tracking-widest uppercase">
+            {/* <div className="font-mono text-xs text-neon-green tracking-widest uppercase">
               [AGENCY_STRENGTHS_METRICS]
-            </div>
+            </div> */}
             <h2 className="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight">
               Why Corporate Partners Choose Us
             </h2>
           </div>
-          <div className="font-mono text-[11px] text-cyber-text-muted max-w-xs leading-relaxed text-left">
+          {/* <div className="font-mono text-[11px] text-cyber-text-muted max-w-xs leading-relaxed text-left">
             We operate at the nexus of modern engineering and visual prestige. Here is our continuous live performance index.
-          </div>
+          </div> */}
         </div>
 
         {/* Bento Grid layout */}

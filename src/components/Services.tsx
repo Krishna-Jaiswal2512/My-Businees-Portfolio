@@ -39,9 +39,9 @@ export default function Services() {
         {/* Labeled Section Header */}
         <div className="border-b border-cyber-border pb-10 mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="space-y-4">
-            <div className="font-mono text-xs text-neon-green tracking-widest uppercase">
+            {/* <div className="font-mono text-xs text-neon-green tracking-widest uppercase">
               [SYSTEM_CAPABILITIES_PORTFOLIO]
-            </div>
+            </div> */}
             <h2 className="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight">
               Modular Engineering Services
             </h2>

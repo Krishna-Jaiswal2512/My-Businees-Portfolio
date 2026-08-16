@@ -56,9 +56,9 @@ export default function Navbar() {
           <a href="#" className="font-display font-black text-sm tracking-widest text-white uppercase">
             NEON_GATE
           </a>
-          <span className="font-mono text-[9px] text-cyber-text-muted border border-cyber-border px-1.5 py-0.5 tracking-tight hidden md:inline-block">
+          {/* <span className="font-mono text-[9px] text-cyber-text-muted border border-cyber-border px-1.5 py-0.5 tracking-tight hidden md:inline-block">
             v4.06_Build
-          </span>
+          </span> */}
         </div>
 
         {/* Desktop navigation */}
@@ -78,13 +78,13 @@ export default function Navbar() {
         <div className="hidden xl:flex items-center space-x-6 font-mono text-[10px] tracking-widest uppercase">
           <div className="flex items-center space-x-2 border-r border-cyber-border pr-6">
             <div className="w-2 h-2 bg-neon-green rounded-full animate-pulse"></div>
-            <span className="text-cyber-text-muted">System:</span> <span className="text-neon-green">Stable</span>
+            <span className="text-cyber-text-muted">System:</span> <span className="text-neon-green">LIVE</span>
           </div>
           
-          <div className="flex items-center space-x-2 border-r border-cyber-border pr-6">
+          {/* <div className="flex items-center space-x-2 border-r border-cyber-border pr-6">
             <Cpu className="w-3.5 h-3.5 text-neon-cyan animate-pulse" />
             <span className="text-cyber-text-muted">MEM: <span className="text-white">3.4GB / 16.0GB</span></span>
-          </div>
+          </div> */}
 
           <div className="text-neon-green tracking-tight font-mono text-[10px]">
             {utcTime || 'SYNCHRONIZING_TIME_CLOCK...'}
@@ -94,7 +94,7 @@ export default function Navbar() {
         {/* Right CTA / Action */}
         <div className="hidden lg:flex items-center">
           <a 
-            href="#calculator"
+            href="#Contact"
             className="px-4 py-1.5 border border-neon-cyan text-neon-cyan hover:bg-neon-cyan hover:text-black font-mono text-[10px] tracking-widest uppercase transition-all duration-300 cursor-none"
           >
             Initialize Project

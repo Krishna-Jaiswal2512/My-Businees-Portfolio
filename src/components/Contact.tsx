@@ -50,16 +50,16 @@ export default function Contact({ lockedConfig }: { lockedConfig?: string }) {
         {/* Labeled Section Header */}
         <div className="border-b border-cyber-border pb-10 mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="space-y-4">
-            <div className="font-mono text-xs text-neon-cyan tracking-widest uppercase">
+            {/* <div className="font-mono text-xs text-neon-cyan tracking-widest uppercase">
               [TRANSMIT_SECURE_INQUIRY]
-            </div>
+            </div> */}
             <h2 className="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight">
               Initiate System Ingress
             </h2>
           </div>
-          <div className="font-mono text-[11px] text-cyber-text-muted max-w-xs leading-relaxed text-left">
+          {/* <div className="font-mono text-[11px] text-cyber-text-muted max-w-xs leading-relaxed text-left">
             Establish a secure socket connection with our design and development crew to launch your digital future product.
-          </div>
+          </div> */}
         </div>
 
         {/* Master dual panel setup */}
@@ -100,7 +100,7 @@ export default function Contact({ lockedConfig }: { lockedConfig?: string }) {
                   </div>
                 )}
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6"  id='Contact'>
                   {/* Name field */}
                   <div className="space-y-2">
                     <label className="font-mono text-[10px] text-cyber-text-muted uppercase tracking-widest block">

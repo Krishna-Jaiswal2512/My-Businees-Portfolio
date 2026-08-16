@@ -66,7 +66,6 @@ export const SERVICES_DATA: ServiceItem[] = [
     avgLatency: '42ms',
     concurrencyRate: '1.2M/hr'
   },
-  ,
   {
     id: 'backend-apis',
     title: 'Beautify Your Existing Webapplication',

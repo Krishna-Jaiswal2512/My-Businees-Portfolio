@@ -54,16 +54,16 @@ export default function Process() {
         {/* Labeled Section Header */}
         <div className="border-b border-cyber-border pb-10 mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="space-y-4">
-            <div className="font-mono text-xs text-neon-green tracking-widest uppercase">
+            {/* <div className="font-mono text-xs text-neon-green tracking-widest uppercase">
               [AUTOMATION_BUILD_PIPELINE]
-            </div>
+            </div> */}
             <h2 className="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight">
               Engineering Architecture Process
             </h2>
           </div>
-          <div className="font-mono text-[11px] text-cyber-text-muted max-w-xs leading-relaxed">
+          {/* <div className="font-mono text-[11px] text-cyber-text-muted max-w-xs leading-relaxed">
             Every product moves through our modular deployment pipeline. Hover over any stage to view process deliverables.
-          </div>
+          </div> */}
         </div>
 
         {/* Chronological Process List */}
@@ -96,9 +96,9 @@ export default function Process() {
                       {step.step}
                     </span>
                     <div>
-                      <div className="font-mono text-[9px] text-cyber-text-muted tracking-widest uppercase">
+                      {/* <div className="font-mono text-[9px] text-cyber-text-muted tracking-widest uppercase">
                         PIPELINE_MODULE
-                      </div>
+                      </div> */}
                       <h3 className="font-display font-semibold text-lg text-white">
                         {step.label}
                       </h3>
