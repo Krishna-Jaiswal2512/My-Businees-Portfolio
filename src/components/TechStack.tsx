@@ -22,11 +22,11 @@ export default function TechStack() {
   ];
 
   const categories = [
-    { id: 'all', name: 'ALL_MODULES' },
-    { id: 'frontend', name: 'FRONTEND' },
-    { id: 'backend', name: 'BACKEND_API' },
-    { id: 'mobile', name: 'MOBILE_NATIVE' },
-    { id: 'cloud', name: 'CLOUD_INFRA' }
+    { id: 'all', name: 'ALL_PROJECT' },
+    { id: 'frontend', name: 'ANDROID' },
+    { id: 'backend', name: 'IOS' },
+    { id: 'mobile', name: 'COMPLEX_WESITE' },
+    { id: 'cloud', name: 'CUSTOM_WESITE' }
   ];
 
   const filteredTechs = activeCategory === 'all'
@@ -70,7 +70,7 @@ export default function TechStack() {
       <div className="absolute top-[30%] right-[10%] w-[350px] h-[350px] rounded-full bg-neon-cyan/5 blur-[120px] pointer-events-none" />
 
       {/* 1. SECTION HEADER */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 mb-16">
+      {/* <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 mb-16">
         <div className="border-b border-cyber-border pb-10 flex flex-col md:flex-row md:items-end justify-between gap-6">
 
           <div className="space-y-4">
@@ -88,7 +88,7 @@ export default function TechStack() {
           </div>
 
         </div>
-      </div>
+      </div> */}
 
       {/* 2. INFINITE COUNTER-SCROLLING MARQUEE */}
       <div className="relative w-full py-10 bg-cyber-dark/40 border-y border-cyber-border space-y-6 select-none">
@@ -148,7 +148,7 @@ export default function TechStack() {
       </div>
 
       {/* 3. INTERACTIVE SEARCH / FILTER TERMINAL SECTION */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 mt-20">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 mt-20" id="work">
 
         {/* Filters control dock */}
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border border-cyber-border bg-cyber-gray p-4 mb-8">
@@ -248,7 +248,7 @@ export default function TechStack() {
         </div>
 
         {/* Dynamic database statistics banner */}
-        <div className="mt-8 border border-cyber-border bg-cyber-gray p-4 flex flex-col md:flex-row md:items-center justify-between font-mono text-[10px] text-cyber-text-muted text-left gap-3">
+        {/* <div className="mt-8 border border-cyber-border bg-cyber-gray p-4 flex flex-col md:flex-row md:items-center justify-between font-mono text-[10px] text-cyber-text-muted text-left gap-3">
 
           <div className="flex items-center space-x-2">
             <Database className="w-4 h-4 text-neon-green" />
@@ -274,7 +274,7 @@ export default function TechStack() {
 
           </div>
 
-        </div>
+        </div> */}
 
       </div>
 
