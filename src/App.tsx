@@ -15,9 +15,11 @@ import ProjectCalculator from './components/ProjectCalculator';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import CustomCursor from './components/CustomCursor';
-import { motion } from 'motion/react';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import TechnologyDetails from './components/TechnologyDetails';
 
 export default function App() {
+
   const [lockedConfig, setLockedConfig] = useState<string>('');
 
   const handleConfigLock = (configText: string) => {
@@ -25,64 +27,81 @@ export default function App() {
   };
 
   return (
-    <div className="bg-black text-white relative min-h-screen font-sans antialiased selection:bg-neon-green selection:text-black">
-      
-      {/* Immersive radial glow background accent */}
-      <div className="absolute top-0 inset-x-0 h-[800px] pointer-events-none bg-[radial-gradient(circle_at_50%_-20%,rgba(34,197,94,0.12),transparent_60%)] z-0" />
+    <BrowserRouter>
+      <Routes>
 
-      {/* Premium custom reticle cursor tracker */}
-      <CustomCursor />
+        {/* MAIN WEBSITE */}
+        <Route
+          path="/"
+          element={
+            <div className="bg-black text-white relative min-h-screen font-sans antialiased selection:bg-neon-green selection:text-black">
 
-      {/* Futuristic scanning background grid */}
-      <div className="fixed inset-0 terminal-grid pointer-events-none opacity-40 z-0" />
-      <div className="fixed inset-0 scanline pointer-events-none opacity-20 z-0" />
+              {/* Immersive radial glow background accent */}
+              <div className="absolute top-0 inset-x-0 h-[800px] pointer-events-none bg-[radial-gradient(circle_at_50%_-20%,rgba(34,197,94,0.12),transparent_60%)] z-0" />
 
-      {/* Left fixed side rail for authentic engineering lab aesthetic */}
-      <aside className="hidden lg:flex fixed left-0 top-20 bottom-12 w-16 border-r border-cyber-border flex-col items-center py-8 justify-between z-30 bg-black select-none">
-        <div className="[writing-mode:vertical-rl] rotate-180 text-[10px] uppercase font-mono tracking-[0.4em] text-cyber-text-muted/60">Est. 2026 // SF_BAY_AREA</div>
-        <div className="flex flex-col space-y-6">
-          <div className="w-1.5 h-1.5 bg-cyber-border-active rounded-full"></div>
-          <div className="w-1.5 h-1.5 bg-neon-green rounded-full animate-pulse"></div>
-          <div className="w-1.5 h-1.5 bg-cyber-border-active rounded-full"></div>
-        </div>
-        <div className="[writing-mode:vertical-rl] text-[10px] uppercase font-mono tracking-[0.4em] text-cyber-text-muted/60">37.7749_122.4194</div>
-      </aside>
+              {/* Premium custom reticle cursor tracker */}
+              <CustomCursor />
 
-      {/* Header element */}
-      <Navbar />
+              {/* Futuristic scanning background grid */}
+              <div className="fixed inset-0 terminal-grid pointer-events-none opacity-40 z-0" />
+              <div className="fixed inset-0 scanline pointer-events-none opacity-20 z-0" />
 
-      {/* Main Container */}
-      <main className="relative z-10 lg:pl-16">
-        
-        {/* 1. Cinematic Hero Terminal block */}
-        <Hero />
+              {/* Left fixed side rail */}
+              <aside className="hidden lg:flex fixed left-0 top-20 bottom-12 w-16 border-r border-cyber-border flex-col items-center py-8 justify-between z-30 bg-black select-none">
 
-        {/* 2. Services Bordered Grid */}
-        <Services />
+                <div className="[writing-mode:vertical-rl] rotate-180 text-[10px] uppercase font-mono tracking-[0.4em] text-cyber-text-muted/60">
+                  Est. 2026 // SF_BAY_AREA
+                </div>
 
-        {/* 3. Selected Work Mockups Showcase */}
-        <SelectedWork />
+                <div className="flex flex-col space-y-6">
+                  <div className="w-1.5 h-1.5 bg-cyber-border-active rounded-full"></div>
+                  <div className="w-1.5 h-1.5 bg-neon-green rounded-full animate-pulse"></div>
+                  <div className="w-1.5 h-1.5 bg-cyber-border-active rounded-full"></div>
+                </div>
 
-        {/* 4. Timeline Process Section */}
-        <Process />
+                <div className="[writing-mode:vertical-rl] text-[10px] uppercase font-mono tracking-[0.4em] text-cyber-text-muted/60">
+                  37.7749_122.4194
+                </div>
 
-        {/* 5. Dual Technology Marquees */}
-        <TechStack />
+              </aside>
 
-        {/* 6. Why Corporate Partners Choose Us */}
-        <WhyUs />
+              {/* Header */}
+              <Navbar />
 
-        {/* 7. Interactive project budget compiler */}
-        <ProjectCalculator onConfigLock={handleConfigLock} />
+              {/* Main Container */}
+              <main className="relative z-10 lg:pl-16">
 
-        {/* 8. Transmit socket contact form */}
-        <Contact lockedConfig={lockedConfig} />
+                <Hero />
 
-      </main>
+                <Services />
 
-      {/* Terminal Monospace Footer */}
-      <Footer />
+                {/* <SelectedWork /> */}
 
-    </div>
+                <Process />
+
+                <TechStack />
+
+                <WhyUs />
+
+                {/* <ProjectCalculator onConfigLock={handleConfigLock} /> */}
+
+                <Contact lockedConfig={lockedConfig} />
+
+              </main>
+
+              <Footer />
+
+            </div>
+          }
+        />
+
+        {/* TECHNOLOGY PAGE */}
+        <Route
+          path="/technology/:id"
+          element={<TechnologyDetails />}
+        />
+
+      </Routes>
+    </BrowserRouter>
   );
 }

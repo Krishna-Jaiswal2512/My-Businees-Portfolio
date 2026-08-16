@@ -59,8 +59,9 @@ export interface ProcessStep {
 }
 
 export interface TechItem {
+  id: string;
   name: string;
-  category: 'frontend' | 'backend' | 'mobile' | 'cloud' | 'architecture';
+  category: string;
   status: 'OPTIMAL' | 'STABLE' | 'EXPERIMENTAL';
   version: string;
 }

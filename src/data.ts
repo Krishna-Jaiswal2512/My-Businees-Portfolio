@@ -7,6 +7,26 @@ import { ServiceItem, ProjectItem, ProcessStep, TechItem } from './types';
 
 export const SERVICES_DATA: ServiceItem[] = [
   {
+    id: 'mobile-apps',
+    title: 'Android & iOS Mobile Apps',
+    technicalLabel: 'SVC_MOBILE_NATIVE_CORE',
+    shortDescription: 'High-performance native and cross-platform mobile experiences that feel fast, run buttery-smooth, and offer exquisite tactile touch interactions.',
+    detailedSpecs: [
+      'Platform: React Native, Kotlin/Swift custom wrappers',
+      'Render Pipeline: 120Hz ProMotion display rendering',
+      'Offline Engine: Local SQLite storage with remote delta sync',
+      'Integrations: Push payloads, biometric auth, camera, geolocation'
+    ],
+    systemLog: [
+      '[SYS_INIT] MOBILE_NATIVE_CORE initialized on iOS & Android simulators.',
+      '[BIO] FaceID/Fingerprint listeners online.',
+      '[SYNC] Offline transactions queued: 0.',
+      '[PERF] FPS stable at 120fps.'
+    ],
+    avgLatency: '24ms',
+    concurrencyRate: '500k/day'
+  },
+  {
     id: 'custom-web',
     title: 'Custom Web Development',
     technicalLabel: 'SVC_HTTP_WEB_ENGINE',
@@ -46,29 +66,10 @@ export const SERVICES_DATA: ServiceItem[] = [
     avgLatency: '42ms',
     concurrencyRate: '1.2M/hr'
   },
-  {
-    id: 'mobile-apps',
-    title: 'Android & iOS Mobile Apps',
-    technicalLabel: 'SVC_MOBILE_NATIVE_CORE',
-    shortDescription: 'High-performance native and cross-platform mobile experiences that feel fast, run buttery-smooth, and offer exquisite tactile touch interactions.',
-    detailedSpecs: [
-      'Platform: React Native, Kotlin/Swift custom wrappers',
-      'Render Pipeline: 120Hz ProMotion display rendering',
-      'Offline Engine: Local SQLite storage with remote delta sync',
-      'Integrations: Push payloads, biometric auth, camera, geolocation'
-    ],
-    systemLog: [
-      '[SYS_INIT] MOBILE_NATIVE_CORE initialized on iOS & Android simulators.',
-      '[BIO] FaceID/Fingerprint listeners online.',
-      '[SYNC] Offline transactions queued: 0.',
-      '[PERF] FPS stable at 120fps.'
-    ],
-    avgLatency: '24ms',
-    concurrencyRate: '500k/day'
-  },
+  ,
   {
     id: 'backend-apis',
-    title: 'High-Scale Backends & APIs',
+    title: 'Beautify Your Existing Webapplication',
     technicalLabel: 'SVC_REST_GRPC_GATEWAY',
     shortDescription: 'Secure, bulletproof REST/GraphQL/gRPC endpoints, microservices architectures, serverless runtimes, and high-performance database design.',
     detailedSpecs: [
@@ -86,26 +87,26 @@ export const SERVICES_DATA: ServiceItem[] = [
     avgLatency: '5ms',
     concurrencyRate: '10M/day'
   },
-  {
-    id: 'ui-ux-design',
-    title: 'High-Fidelity UI/UX Design',
-    technicalLabel: 'SVC_DESIGN_VECTOR_LAB',
-    shortDescription: 'Dark-themed, tactical terminal interfaces, geometric typography systems, and customized visual identities crafted to distinguish premium brands.',
-    detailedSpecs: [
-      'Design Style: Swiss Grid, Brutalist minimalism, Futuristic HUD',
-      'Typography: High-contrast proportional font pairing',
-      'Micro-animations: Meaningful gesture triggers and hover replies',
-      'Consistency: Enterprise design tokens exported directly to code'
-    ],
-    systemLog: [
-      '[SYS_INIT] DESIGN_VECTOR_LAB visual assets exported.',
-      '[GRID] Aligning layout to strict mathematical grid.',
-      '[TOKEN] Generating CSS variables from design system...',
-      '[RENDER] 100% vector scaling complete without raster loss.'
-    ],
-    avgLatency: 'N/A',
-    concurrencyRate: 'Active'
-  }
+  // {
+  //   id: 'ui-ux-design',
+  //   title: 'High-Fidelity UI/UX Design',
+  //   technicalLabel: 'SVC_DESIGN_VECTOR_LAB',
+  //   shortDescription: 'Dark-themed, tactical terminal interfaces, geometric typography systems, and customized visual identities crafted to distinguish premium brands.',
+  //   detailedSpecs: [
+  //     'Design Style: Swiss Grid, Brutalist minimalism, Futuristic HUD',
+  //     'Typography: High-contrast proportional font pairing',
+  //     'Micro-animations: Meaningful gesture triggers and hover replies',
+  //     'Consistency: Enterprise design tokens exported directly to code'
+  //   ],
+  //   systemLog: [
+  //     '[SYS_INIT] DESIGN_VECTOR_LAB visual assets exported.',
+  //     '[GRID] Aligning layout to strict mathematical grid.',
+  //     '[TOKEN] Generating CSS variables from design system...',
+  //     '[RENDER] 100% vector scaling complete without raster loss.'
+  //   ],
+  //   avgLatency: 'N/A',
+  //   concurrencyRate: 'Active'
+  // }
 ];
 
 export const PROJECTS_DATA: ProjectItem[] = [
@@ -212,66 +213,66 @@ export const PROJECTS_DATA: ProjectItem[] = [
 export const PROCESS_STEPS_DATA: ProcessStep[] = [
   {
     step: '01',
-    label: 'PROBE_SYSTEM',
-    systemCommand: 'aegis --probe-requirements --deep-analyze',
+    label: 'UNDERSTAND_REQUIREMENTS',
+    systemCommand: 'client --analyze-requirements --define-scope',
     completionRate: '100%',
-    duration: '48 Hrs',
+    duration: '1-2 Days',
     details: [
-      'Exhaustive analysis of existing system infrastructure and software bottlenecks.',
-      'Comprehensive scoping of feature metrics, user-flows, and security objectives.',
-      'Definition of strict performance parameters and scale thresholds.'
+      'Understand the client’s business, goals, target audience, and project expectations.',
+      'Gather all required pages, features, functionality, content, and technical requirements.',
+      'Finalize the project scope, timeline, deliverables, and development requirements.'
     ],
     status: 'COMPILED'
   },
   {
     step: '02',
-    label: 'VECTOR_MAPPING',
-    systemCommand: 'figma --export-design-tokens --swiss-grid',
+    label: 'DESIGN_APPROVAL',
+    systemCommand: 'figma --create-design --client-review',
     completionRate: '100%',
-    duration: '72 Hrs',
+    duration: '2-4 Days',
     details: [
-      'Creation of sharp, minimal, user-centered interface layouts focusing on visual clarity.',
-      'Definition of exact design tokens (colors, font weights, typographic spacing) mapped directly to code.',
-      'Interactive wireframing of responsive structures and complex transition hierarchies.'
+      'Create the initial UI/UX design based on the approved project requirements.',
+      'Share the design with the client for review, feedback, and visual adjustments.',
+      'Implement feedback and finalize the design after receiving client approval.'
     ],
     status: 'COMPILED'
   },
   {
     step: '03',
-    label: 'COMPILE_BUILD',
-    systemCommand: 'vite build --production --minify-esbuild',
+    label: 'FIRST_RELEASE',
+    systemCommand: 'build --develop-approved-design --first-release',
     completionRate: 'Initializing',
-    duration: '2-4 Weeks',
+    duration: '1-3 Weeks',
     details: [
-      'Clean, modular, type-safe software development in React, TypeScript, and Tailwind CSS.',
-      'Backend engineering with ultra-fast APIs, Redis cache tables, and PostgreSQL database logic.',
-      'Integration of Framer Motion and GSAP for state-of-the-art interactive scrolling animations.'
+      'Develop the approved design with all agreed features and required functionality.',
+      'Perform responsive testing and verify the website across different devices and browsers.',
+      'Deliver the first working version to the client for review and feedback.'
     ],
     status: 'EXECUTING'
   },
   {
     step: '04',
-    label: 'INTEGRITY_AUDIT',
-    systemCommand: 'npm run test:security --benchmark --perf',
+    label: 'REQUIRED_CHANGES',
+    systemCommand: 'revision --apply-feedback --optimize-build',
     completionRate: '0%',
-    duration: '96 Hrs',
+    duration: '1-3 Days',
     details: [
-      'Rigorous unit testing, integration tests, and simulated high-concurrency traffic testing.',
-      'Full Lighthouse analysis and core web vitals speed verification.',
-      'Comprehensive code security auditing to protect sensitive credentials and data pathways.'
+      'Collect and review the client’s feedback and requested changes from the first release.',
+      'Implement the required revisions, corrections, content updates, and improvements.',
+      'Review the updated version with the client and confirm that all requested changes are completed.'
     ],
     status: 'INITIALIZING'
   },
   {
     step: '05',
-    label: 'SERVICE_INGRESS',
-    systemCommand: 'gcloud run deploy --region=us-central1',
+    label: 'FINAL_DELIVERY',
+    systemCommand: 'deploy --production --final-delivery',
     completionRate: '0%',
-    duration: '24 Hrs',
+    duration: '1-2 Days',
     details: [
-      'Automated deployment into secure, scale-to-zero container platforms on Cloud Run or AWS.',
-      'Global CDN mapping and Edge configuration for sub-100ms globally distributed payload delivery.',
-      '24/7 technical monitoring setup with live alerts and automated recovery loops.'
+      'Perform final testing, quality checks, responsiveness checks, and performance verification.',
+      'Deploy the completed project to the client’s production hosting or preferred platform.',
+      'Deliver the final website along with required access, files, credentials, and project handover.'
     ],
     status: 'PENDING'
   }
@@ -279,26 +280,144 @@ export const PROCESS_STEPS_DATA: ProcessStep[] = [
 
 export const TECH_ITEMS_DATA: TechItem[] = [
   // Frontend
-  { name: 'React 19', category: 'frontend', status: 'OPTIMAL', version: 'v19.0' },
-  { name: 'TypeScript', category: 'frontend', status: 'OPTIMAL', version: 'v5.8' },
-  { name: 'Vite Compiler', category: 'frontend', status: 'OPTIMAL', version: 'v6.2' },
-  { name: 'Tailwind CSS v4', category: 'frontend', status: 'OPTIMAL', version: 'v4.1' },
-  { name: 'Framer Motion', category: 'frontend', status: 'OPTIMAL', version: 'v12.2' },
-  { name: 'GSAP Animation', category: 'frontend', status: 'OPTIMAL', version: 'v3.12' },
+  {
+    id: 'react-19',
+    name: 'React 19',
+    category: 'frontend',
+    status: 'OPTIMAL',
+    version: 'v19.0'
+  },
+
+  {
+    id: 'typescript',
+    name: 'TypeScript',
+    category: 'frontend',
+    status: 'OPTIMAL',
+    version: 'v5.8'
+  },
+
+  {
+    id: 'vite-compiler',
+    name: 'Vite Compiler',
+    category: 'frontend',
+    status: 'OPTIMAL',
+    version: 'v6.2'
+  },
+
+  {
+    id: 'tailwind-css',
+    name: 'Tailwind CSS v4',
+    category: 'frontend',
+    status: 'OPTIMAL',
+    version: 'v4.1'
+  },
+
+  {
+    id: 'framer-motion',
+    name: 'Framer Motion',
+    category: 'frontend',
+    status: 'OPTIMAL',
+    version: 'v12.2'
+  },
+
+  {
+    id: 'gsap-animation',
+    name: 'GSAP Animation',
+    category: 'frontend',
+    status: 'OPTIMAL',
+    version: 'v3.12'
+  },
+
   // Backend
-  { name: 'Express / Node.js', category: 'backend', status: 'STABLE', version: 'v22.14' },
-  { name: 'Go / gRPC', category: 'backend', status: 'OPTIMAL', version: 'v1.22' },
-  { name: 'Rust Engine', category: 'backend', status: 'EXPERIMENTAL', version: 'v1.78' },
+  {
+    id: 'express-nodejs',
+    name: 'Express / Node.js',
+    category: 'backend',
+    status: 'STABLE',
+    version: 'v22.14'
+  },
+
+  {
+    id: 'go-grpc',
+    name: 'Go / gRPC',
+    category: 'backend',
+    status: 'OPTIMAL',
+    version: 'v1.22'
+  },
+
+  {
+    id: 'rust-engine',
+    name: 'Rust Engine',
+    category: 'backend',
+    status: 'EXPERIMENTAL',
+    version: 'v1.78'
+  },
+
   // Mobile
-  { name: 'React Native', category: 'mobile', status: 'STABLE', version: 'v0.74' },
-  { name: 'Swift UI', category: 'mobile', status: 'OPTIMAL', version: 'v5.0' },
-  { name: 'Kotlin Compose', category: 'mobile', status: 'OPTIMAL', version: 'v2.0' },
+  {
+    id: 'react-native',
+    name: 'React Native',
+    category: 'mobile',
+    status: 'STABLE',
+    version: 'v0.74'
+  },
+
+  {
+    id: 'swift-ui',
+    name: 'Swift UI',
+    category: 'mobile',
+    status: 'OPTIMAL',
+    version: 'v5.0'
+  },
+
+  {
+    id: 'kotlin-compose',
+    name: 'Kotlin Compose',
+    category: 'mobile',
+    status: 'OPTIMAL',
+    version: 'v2.0'
+  },
+
   // Cloud
-  { name: 'Docker Containers', category: 'cloud', status: 'OPTIMAL', version: 'v26.0' },
-  { name: 'Kubernetes Orchestration', category: 'cloud', status: 'STABLE', version: 'v1.30' },
-  { name: 'Google Cloud Platform', category: 'cloud', status: 'OPTIMAL', version: 'GCP-2026' },
-  { name: 'PostgreSQL DB', category: 'architecture', status: 'OPTIMAL', version: 'v16.2' },
-  { name: 'Redis Cache', category: 'architecture', status: 'OPTIMAL', version: 'v7.2' }
+  {
+    id: 'docker-containers',
+    name: 'Docker Containers',
+    category: 'cloud',
+    status: 'OPTIMAL',
+    version: 'v26.0'
+  },
+
+  {
+    id: 'kubernetes',
+    name: 'Kubernetes Orchestration',
+    category: 'cloud',
+    status: 'STABLE',
+    version: 'v1.30'
+  },
+
+  {
+    id: 'google-cloud',
+    name: 'Google Cloud Platform',
+    category: 'cloud',
+    status: 'OPTIMAL',
+    version: 'GCP-2026'
+  },
+
+  {
+    id: 'postgresql',
+    name: 'PostgreSQL DB',
+    category: 'architecture',
+    status: 'OPTIMAL',
+    version: 'v16.2'
+  },
+
+  {
+    id: 'redis-cache',
+    name: 'Redis Cache',
+    category: 'architecture',
+    status: 'OPTIMAL',
+    version: 'v7.2'
+  }
 ];
 
 export const WHY_US_REASONS = [

@@ -46,7 +46,7 @@ export default function Contact({ lockedConfig }: { lockedConfig?: string }) {
       <div className="absolute bottom-[10%] left-[20%] w-[350px] h-[350px] rounded-full bg-neon-cyan/5 blur-[120px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
+
         {/* Labeled Section Header */}
         <div className="border-b border-cyber-border pb-10 mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="space-y-4">
@@ -64,20 +64,20 @@ export default function Contact({ lockedConfig }: { lockedConfig?: string }) {
 
         {/* Master dual panel setup */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
-          
+
           {/* Left panel: Form fields (7 cols wide) */}
           <div className="lg:col-span-7 border border-cyber-border bg-cyber-dark/40 p-6 sm:p-8 text-left" style={{ clipPath: 'polygon(0% 0%, 100% 0%, 100% 97%, 97% 100%, 0% 100%)' }}>
-            
+
             {hasSubmitted ? (
               <div className="space-y-6 py-12 text-center flex flex-col items-center justify-center">
                 <div className="w-16 h-16 border border-neon-green bg-neon-green/5 text-neon-green flex items-center justify-center animate-bounce rounded-none">
                   <Sparkles className="w-8 h-8" />
                 </div>
-                
+
                 <h3 className="font-display font-bold text-2xl text-white">
                   Transmission Compiled Successfully!
                 </h3>
-                
+
                 <p className="font-mono text-xs text-cyber-text-muted max-w-md leading-relaxed">
                   [SUCCESS] Secure packet broadcast has been compiled and routed to active developers. We will contact your node within 12 standard business hours.
                 </p>
@@ -91,7 +91,7 @@ export default function Contact({ lockedConfig }: { lockedConfig?: string }) {
               </div>
             ) : (
               <form onSubmit={handleSubmitInquiry} className="space-y-6">
-                
+
                 {/* Visual logs status for form validation errors */}
                 {errorLog && (
                   <div className="border border-red-500/30 bg-red-500/5 p-4 font-mono text-[10px] text-red-400 flex items-center space-x-2">
@@ -104,7 +104,7 @@ export default function Contact({ lockedConfig }: { lockedConfig?: string }) {
                   {/* Name field */}
                   <div className="space-y-2">
                     <label className="font-mono text-[10px] text-cyber-text-muted uppercase tracking-widest block">
-                      NODE_IDENTIFIER_NAME *
+                      YOUR_NAME
                     </label>
                     <input
                       type="text"
@@ -119,7 +119,7 @@ export default function Contact({ lockedConfig }: { lockedConfig?: string }) {
                   {/* Email field */}
                   <div className="space-y-2">
                     <label className="font-mono text-[10px] text-cyber-text-muted uppercase tracking-widest block">
-                      SECURE_EMAIL_ENDPOINT *
+                      YOUR_EMAIL
                     </label>
                     <input
                       type="email"
@@ -134,7 +134,7 @@ export default function Contact({ lockedConfig }: { lockedConfig?: string }) {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                   {/* Company field */}
-                  <div className="space-y-2">
+                  {/* <div className="space-y-2">
                     <label className="font-mono text-[10px] text-cyber-text-muted uppercase tracking-widest block">
                       CORPORATE_ENTITY
                     </label>
@@ -145,23 +145,23 @@ export default function Contact({ lockedConfig }: { lockedConfig?: string }) {
                       onChange={(e) => setFormData({ ...formData, company: e.target.value })}
                       className="w-full bg-black border border-cyber-border focus:border-neon-green px-4 py-3 font-mono text-xs text-white outline-none transition-colors"
                     />
-                  </div>
+                  </div> */}
 
                   {/* Subject placeholder text */}
-                  <div className="space-y-2">
+                  {/* <div className="space-y-2">
                     <label className="font-mono text-[10px] text-cyber-text-muted uppercase tracking-widest block">
                       TRANSMISSION_PROTOCOL
                     </label>
                     <div className="w-full bg-cyber-gray border border-cyber-border px-4 py-3 font-mono text-xs text-zinc-500">
                       TLS_ENCRYPTED_INQUIRY
                     </div>
-                  </div>
+                  </div> */}
                 </div>
 
                 {/* Message field */}
                 <div className="space-y-2">
                   <label className="font-mono text-[10px] text-cyber-text-muted uppercase tracking-widest block">
-                    PROJECT_DESCRIPTION_&_INSTRUCTIONS *
+                    PROJECT_DESCRIPTION_&_INSTRUCTIONS
                     {lockedConfig && <span className="text-neon-cyan ml-1">[LOCKED_EST_AUTO_APPENDED]</span>}
                   </label>
                   <textarea
@@ -178,11 +178,11 @@ export default function Contact({ lockedConfig }: { lockedConfig?: string }) {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="font-mono text-xs text-black bg-neon-green hover:bg-neon-cyan disabled:bg-zinc-800 disabled:text-zinc-500 disabled:border-zinc-800 px-8 py-4 tracking-widest font-bold transition-all relative flex items-center justify-center space-x-2"
+                  className="font-mono text-xs text-black bg-neon-green hover:bg-neon-cyan disabled:bg-zinc-800 disabled:text-zinc-500 disabled:border-zinc-800 px-8 py-4 tracking-widest font-bold transition-all relative flex items-center justify-center space-x-2 ml-40"
                   style={{ clipPath: 'polygon(0% 0%, 100% 0%, 100% 80%, 93% 100%, 0% 100%)' }}
                 >
                   <Send className="w-4 h-4" />
-                  <span>{isSubmitting ? 'TRANSMITTING_PACKET...' : 'EXECUTE_SECURE_TRANSMIT'}</span>
+                  <span>{isSubmitting ? 'TRANSMITTING_PACKET...' : 'SUBMIT_DETAIL'}</span>
                 </button>
 
               </form>
@@ -193,9 +193,9 @@ export default function Contact({ lockedConfig }: { lockedConfig?: string }) {
           {/* Right panel: Active estimate parameters summary block (5 cols wide) */}
           <div className="lg:col-span-5 flex flex-col justify-between border border-cyber-border bg-black p-6 relative overflow-hidden" style={{ clipPath: 'polygon(0% 0%, 100% 0%, 100% 95%, 95% 100%, 0% 100%)' }}>
             <div className="scanline absolute inset-0 pointer-events-none" />
-            
+
             <div className="space-y-6 text-left">
-              
+
               {/* Compiler Header */}
               <div className="flex items-center justify-between border-b border-cyber-border pb-4 font-mono text-[10px] text-cyber-text-muted">
                 <span className="flex items-center gap-1">
@@ -209,7 +209,7 @@ export default function Contact({ lockedConfig }: { lockedConfig?: string }) {
                   <div className="font-mono text-[9px] text-neon-green uppercase tracking-wide">
                     &gt; ACTIVE_CALCULATOR_PROFILE_LOCKED
                   </div>
-                  
+
                   <div className="border border-neon-cyan/40 bg-neon-cyan/5 p-4 font-mono text-[10px] text-zinc-300 space-y-2">
                     {lockedConfig.split('\n').map((line, idx) => (
                       <div key={idx} className="leading-relaxed">
