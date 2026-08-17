@@ -9,22 +9,22 @@ export const SERVICES_DATA: ServiceItem[] = [
   {
     id: 'mobile-apps',
     title: 'Android & iOS Mobile Apps',
-    technicalLabel: 'CUSTOM MOBILE APP DEVELOPMENT',
+    technicalLabel: 'MOBILE APP DEVELOPMENT',
     shortDescription:
-      'Custom mobile applications designed to give your customers a fast, smooth and reliable experience on Android and iOS.',
+      'Custom mobile apps built for a smooth and reliable user experience.',
 
     detailedSpecs: [
-      'What You Get: Custom Android & iOS mobile application',
-      'User Experience: Modern, responsive and easy-to-use interface',
-      'Features: Login, notifications, payments',
-      'Integration: APIs, third-party services and business systems'
+      'Includes: Custom mobile app development',
+      'Features: Login, payments & notifications',
+      'Experience: Fast, responsive & user-friendly',
+      'Delivery: Tested & ready for deployment'
     ],
 
     systemLog: [
-      '[START] Understanding your mobile app requirements...',
-      '[DESIGN] Creating a smooth and user-friendly experience...',
-      '[BUILD] Developing core features and functionality...',
-      '[READY] Application prepared for testing and deployment.'
+      '[START] Project requirements received...',
+      '[BUILD] Mobile application development...',
+      '[TEST] Checking app functionality...',
+      '[READY] Application ready for deployment.'
     ],
 
     avgLatency: 'ANDROID + IOS',
@@ -34,22 +34,22 @@ export const SERVICES_DATA: ServiceItem[] = [
   {
     id: 'custom-web',
     title: 'Custom Web Development',
-    technicalLabel: 'CUSTOM WEBSITE DEVELOPMENT',
+    technicalLabel: 'WEBSITE DEVELOPMENT',
     shortDescription:
-      'Modern, responsive websites built around your brand, business goals and customer needs.',
+      'Modern websites designed around your brand and business goals.',
 
     detailedSpecs: [
-      'What You Get: Custom-designed business website',
-      'Experience: Responsive design for mobile, tablet and desktop',
-      'Features: Contact forms, animations, integrations and custom sections',
-      'Delivery: Fast, polished and production-ready website'
+      'Includes: Custom website development',
+      'Features: Forms, animations & integrations',
+      'Experience: Responsive on all devices',
+      'Delivery: Tested & ready for launch'
     ],
 
     systemLog: [
-      '[START] Understanding your business and website requirements...',
-      '[DESIGN] Building a modern visual experience...',
-      '[BUILD] Developing responsive website sections...',
-      '[READY] Website prepared for launch.'
+      '[START] Website requirements received...',
+      '[BUILD] Website development in progress...',
+      '[TEST] Checking responsive layouts...',
+      '[READY] Website ready for launch.'
     ],
 
     avgLatency: 'WEB + MOBILE',
@@ -59,22 +59,22 @@ export const SERVICES_DATA: ServiceItem[] = [
   {
     id: 'web-apps',
     title: 'Complex Web Applications',
-    technicalLabel: 'CUSTOM WEB APPLICATIONS',
+    technicalLabel: 'WEB APPLICATIONS',
     shortDescription:
-      'Powerful web applications built for businesses that need more than a traditional website.',
+      'Powerful web applications built for complex business requirements.',
 
     detailedSpecs: [
-      'What You Get: Custom web application built around your workflow',
-      'Features: User accounts, dashboards, forms and business functionality',
-      'Integration: APIs, databases, payment systems and third-party services',
-      'Experience: Secure, responsive and easy-to-use application'
+      'Includes: Custom web application',
+      'Features: Dashboards, accounts & workflows',
+      'Experience: Secure, responsive & scalable',
+      'Delivery: Tested & ready for deployment'
     ],
 
     systemLog: [
-      '[START] Understanding application requirements and workflow...',
-      '[ARCHITECTURE] Planning features and user experience...',
-      '[BUILD] Developing application functionality...',
-      '[READY] Application prepared for testing and deployment.'
+      '[START] Application requirements received...',
+      '[BUILD] Core application development...',
+      '[TEST] Checking features and workflows...',
+      '[READY] Application ready for deployment.'
     ],
 
     avgLatency: 'WEB APP',
@@ -86,24 +86,24 @@ export const SERVICES_DATA: ServiceItem[] = [
     title: 'Redesign & Improve Your Existing Web Application',
     technicalLabel: 'APPLICATION REDESIGN',
     shortDescription:
-      'Give your existing application a modern look, better user experience and a more professional appearance without rebuilding everything from scratch.',
+      'Modernize your existing application with a cleaner look and better experience.',
 
     detailedSpecs: [
-      'What You Get: Modern redesign of your existing application',
-      'User Experience: Better navigation, layouts and overall usability',
-      'Improvements: Responsive design, visual updates and performance improvements',
-      'Preservation: Keep your existing features and business functionality'
+      'Includes: UI redesign & improvements',
+      'Features: Better layouts & navigation',
+      'Experience: Modern, responsive & intuitive',
+      'Delivery: Improved existing application'
     ],
 
     systemLog: [
-      '[START] Reviewing your existing application...',
-      '[AUDIT] Identifying UI and user experience improvements...',
-      '[REDESIGN] Modernizing layouts and visual elements...',
-      '[READY] Improved application prepared for release.'
+      '[START] Existing application reviewed...',
+      '[AUDIT] Identifying improvement areas...',
+      '[REDESIGN] Updating UI and experience...',
+      '[READY] Improved application ready.'
     ],
 
     avgLatency: 'EXISTING APP',
-    concurrencyRate: 'REDESIGN + IMPROVE'
+    concurrencyRate: 'REDESIGN'
   }
 ];
 

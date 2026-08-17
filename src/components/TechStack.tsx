@@ -12,13 +12,12 @@ export default function TechStack() {
   const [activeCategory, setActiveCategory] = useState<string>('all');
 
   const marqueeItemsRow1 = [
-    'REACT_19', 'TYPESCRIPT', 'VITE_COMPILER', 'TAILWIND_V4', 'GO_LANG', 'RUST_ENGINE',
-    'POSTGRESQL', 'REDIS_DB', 'DOCKER_CONTAINER', 'KUBERNETES', 'GOOGLE_CLOUD', 'AWS_EDGE'
+    'REACT_19', 'TYPESCRIPT', 'VITE_COMPILER', 'TAILWIND_V4'
   ];
 
   const marqueeItemsRow2 = [
-    'GRPC_CHANNELS', 'NEST_JS', 'REACT_NATIVE', 'SWIFT_UI', 'KOTLIN_COMPOSE', 'EXPRESS_SERVER',
-    'WEBSOCKETS', 'GSAP_MOTION', 'FRAMER_ANIMATE', 'RECHARTS_DATA', 'SECURE_OAUTH', 'TLS_CRYPT'
+    'REACT_NATIVE','EXPRESS_SERVER',
+    'WEBSOCKETS', 'SECURE_OAUTH'
   ];
 
   const categories = [

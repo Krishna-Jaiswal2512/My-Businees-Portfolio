@@ -46,9 +46,9 @@ export default function Services() {
               Modular Engineering Services
             </h2>
           </div>
-          <div className="font-mono text-[11px] text-cyber-text-muted max-w-xs leading-relaxed">
+          {/* <div className="font-mono text-[11px] text-cyber-text-muted max-w-xs leading-relaxed">
             We operate as a high-density tactical digital development team. Select any framework focus to view technical specifications.
-          </div>
+          </div> */}
         </div>
 
         {/* Master layout grid */}

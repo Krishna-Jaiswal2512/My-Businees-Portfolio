@@ -61,7 +61,7 @@ export default function WhyUs() {
 
             <div className="border-t border-cyber-border-active pt-4 flex flex-wrap items-center justify-between font-mono text-[10px] text-cyber-text-muted gap-2">
               <span>AVG_TIME_TO_INTERACTIVE: 0.12s</span>
-              <span className="text-neon-green">STATUS: COMPILER_MAX_VELOCITY</span>
+              {/* <span className="text-neon-green">STATUS: COMPILER_MAX_VELOCITY</span> */}
             </div>
           </div>
 
