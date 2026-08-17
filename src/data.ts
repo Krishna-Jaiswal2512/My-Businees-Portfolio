@@ -9,103 +9,102 @@ export const SERVICES_DATA: ServiceItem[] = [
   {
     id: 'mobile-apps',
     title: 'Android & iOS Mobile Apps',
-    technicalLabel: 'SVC_MOBILE_NATIVE_CORE',
-    shortDescription: 'High-performance native and cross-platform mobile experiences that feel fast, run buttery-smooth, and offer exquisite tactile touch interactions.',
+    technicalLabel: 'CUSTOM MOBILE APP DEVELOPMENT',
+    shortDescription:
+      'Custom mobile applications designed to give your customers a fast, smooth and reliable experience on Android and iOS.',
+
     detailedSpecs: [
-      'Platform: React Native, Kotlin/Swift custom wrappers',
-      'Render Pipeline: 120Hz ProMotion display rendering',
-      'Offline Engine: Local SQLite storage with remote delta sync',
-      'Integrations: Push payloads, biometric auth, camera, geolocation'
+      'What You Get: Custom Android & iOS mobile application',
+      'User Experience: Modern, responsive and easy-to-use interface',
+      'Features: Login, notifications, payments',
+      'Integration: APIs, third-party services and business systems'
     ],
+
     systemLog: [
-      '[SYS_INIT] MOBILE_NATIVE_CORE initialized on iOS & Android simulators.',
-      '[BIO] FaceID/Fingerprint listeners online.',
-      '[SYNC] Offline transactions queued: 0.',
-      '[PERF] FPS stable at 120fps.'
+      '[START] Understanding your mobile app requirements...',
+      '[DESIGN] Creating a smooth and user-friendly experience...',
+      '[BUILD] Developing core features and functionality...',
+      '[READY] Application prepared for testing and deployment.'
     ],
-    avgLatency: '24ms',
-    concurrencyRate: '500k/day'
+
+    avgLatency: 'ANDROID + IOS',
+    concurrencyRate: 'CUSTOM BUILD'
   },
+
   {
     id: 'custom-web',
     title: 'Custom Web Development',
-    technicalLabel: 'SVC_HTTP_WEB_ENGINE',
-    shortDescription: 'Highly optimized, bespoke digital storefronts and marketing terminals engineered for speed, flawless SEO, and maximum conversion rates.',
+    technicalLabel: 'CUSTOM WEBSITE DEVELOPMENT',
+    shortDescription:
+      'Modern, responsive websites built around your brand, business goals and customer needs.',
+
     detailedSpecs: [
-      'Lighthouse Score: 100/100 Core Web Vitals',
-      'Asset Delivery: Multi-CDN Edge Caching',
-      'Architectures: Static Site Generation (SSG), Incremental Static Regeneration (ISR)',
-      'Typography: Tailored display scales with custom responsive layouts'
+      'What You Get: Custom-designed business website',
+      'Experience: Responsive design for mobile, tablet and desktop',
+      'Features: Contact forms, animations, integrations and custom sections',
+      'Delivery: Fast, polished and production-ready website'
     ],
+
     systemLog: [
-      '[SYS_INIT] HTTP_WEB_ENGINE mounted successfully.',
-      '[OPTIMIZE] Bundling assets with Vite compiler...',
-      '[PERF] Total JS payload < 45kb Gzipped.',
-      '[DEPLOY] Edge-cached static content mapped globally.'
+      '[START] Understanding your business and website requirements...',
+      '[DESIGN] Building a modern visual experience...',
+      '[BUILD] Developing responsive website sections...',
+      '[READY] Website prepared for launch.'
     ],
-    avgLatency: '18ms',
-    concurrencyRate: '150k/min'
+
+    avgLatency: 'WEB + MOBILE',
+    concurrencyRate: 'CUSTOM BUILD'
   },
+
   {
     id: 'web-apps',
     title: 'Complex Web Applications',
-    technicalLabel: 'SVC_REACT_APP_STACK',
-    shortDescription: 'Enterprise-grade SaaS products, custom administration dashboards, and rich real-time portals with complex state management and secure access control.',
+    technicalLabel: 'CUSTOM WEB APPLICATIONS',
+    shortDescription:
+      'Powerful web applications built for businesses that need more than a traditional website.',
+
     detailedSpecs: [
-      'State Machine: Client-side synchronized local caches',
-      'Real-time: Bidirectional WebSockets and SSE channels',
-      'Database: Real-time Firestore or relational Cloud SQL clusters',
-      'Fidelity: Interactive charts, responsive workspaces, and nested navigation'
+      'What You Get: Custom web application built around your workflow',
+      'Features: User accounts, dashboards, forms and business functionality',
+      'Integration: APIs, databases, payment systems and third-party services',
+      'Experience: Secure, responsive and easy-to-use application'
     ],
+
     systemLog: [
-      '[SYS_INIT] REACT_APP_STACK active on 0.0.0.0:3000.',
-      '[WS] Secure socket connection established.',
-      '[STATE] Local cache synced with remote DB in 8ms.',
-      '[MUTATION] Transmitting delta updates successfully.'
+      '[START] Understanding application requirements and workflow...',
+      '[ARCHITECTURE] Planning features and user experience...',
+      '[BUILD] Developing application functionality...',
+      '[READY] Application prepared for testing and deployment.'
     ],
-    avgLatency: '42ms',
-    concurrencyRate: '1.2M/hr'
+
+    avgLatency: 'WEB APP',
+    concurrencyRate: 'CUSTOM BUILD'
   },
+
   {
     id: 'backend-apis',
-    title: 'Beautify Your Existing Webapplication',
-    technicalLabel: 'SVC_REST_GRPC_GATEWAY',
-    shortDescription: 'Secure, bulletproof REST/GraphQL/gRPC endpoints, microservices architectures, serverless runtimes, and high-performance database design.',
+    title: 'Redesign & Improve Your Existing Web Application',
+    technicalLabel: 'APPLICATION REDESIGN',
+    shortDescription:
+      'Give your existing application a modern look, better user experience and a more professional appearance without rebuilding everything from scratch.',
+
     detailedSpecs: [
-      'Languages: Node.js (TypeScript), Go, Rust',
-      'Caching Strategy: Multi-tier Redis storage & memory tables',
-      'Access Management: JWT OAuth2 + cryptographic session tokens',
-      'Ingress: Rate-limiting, DDoS shielding, and automated load balancing'
+      'What You Get: Modern redesign of your existing application',
+      'User Experience: Better navigation, layouts and overall usability',
+      'Improvements: Responsive design, visual updates and performance improvements',
+      'Preservation: Keep your existing features and business functionality'
     ],
+
     systemLog: [
-      '[SYS_INIT] REST_GRPC_GATEWAY running production-cluster.',
-      '[DB_POOL] 50 active PostgreSQL database connections.',
-      '[CACHE] Redis cache hit rate: 94.2%.',
-      '[SEC] Cryptographic signature valid.'
+      '[START] Reviewing your existing application...',
+      '[AUDIT] Identifying UI and user experience improvements...',
+      '[REDESIGN] Modernizing layouts and visual elements...',
+      '[READY] Improved application prepared for release.'
     ],
-    avgLatency: '5ms',
-    concurrencyRate: '10M/day'
-  },
-  // {
-  //   id: 'ui-ux-design',
-  //   title: 'High-Fidelity UI/UX Design',
-  //   technicalLabel: 'SVC_DESIGN_VECTOR_LAB',
-  //   shortDescription: 'Dark-themed, tactical terminal interfaces, geometric typography systems, and customized visual identities crafted to distinguish premium brands.',
-  //   detailedSpecs: [
-  //     'Design Style: Swiss Grid, Brutalist minimalism, Futuristic HUD',
-  //     'Typography: High-contrast proportional font pairing',
-  //     'Micro-animations: Meaningful gesture triggers and hover replies',
-  //     'Consistency: Enterprise design tokens exported directly to code'
-  //   ],
-  //   systemLog: [
-  //     '[SYS_INIT] DESIGN_VECTOR_LAB visual assets exported.',
-  //     '[GRID] Aligning layout to strict mathematical grid.',
-  //     '[TOKEN] Generating CSS variables from design system...',
-  //     '[RENDER] 100% vector scaling complete without raster loss.'
-  //   ],
-  //   avgLatency: 'N/A',
-  //   concurrencyRate: 'Active'
-  // }
+
+    avgLatency: 'EXISTING APP',
+    concurrencyRate: 'REDESIGN + IMPROVE'
+  }
 ];
 
 export const PROJECTS_DATA: ProjectItem[] = [

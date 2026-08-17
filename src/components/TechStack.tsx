@@ -54,10 +54,10 @@ export default function TechStack() {
   // OPEN TECHNOLOGY IN A NEW TAB
   // --------------------------------------------------
   const openTechnology = (tech: TechItem) => {
-  const url = `${window.location.origin}/technology/${tech.id}`;
+    const url = `${window.location.origin}/technology/${tech.id}`;
 
-  window.open(url, '_blank');
-};
+    window.open(url, '_blank');
+  };
 
 
   return (
@@ -165,8 +165,8 @@ export default function TechStack() {
                 key={cat.id}
                 onClick={() => setActiveCategory(cat.id)}
                 className={`font-mono text-[10px] px-3.5 py-1.5 transition-all tracking-wider ${activeCategory === cat.id
-                    ? 'bg-neon-cyan text-black font-bold'
-                    : 'text-cyber-text-muted bg-black border border-cyber-border hover:border-cyber-border-active hover:text-white'
+                  ? 'bg-neon-cyan text-black font-bold'
+                  : 'text-cyber-text-muted bg-black border border-cyber-border hover:border-cyber-border-active hover:text-white'
                   }`}
               >
                 [{cat.name}]
